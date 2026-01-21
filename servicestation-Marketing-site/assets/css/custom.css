@@ -1,0 +1,2099 @@
+:root {
+    /* Additional Color Variables */
+    --color-light-grey: #F5F9FC;
+    --color-black-05: rgba(0, 0, 0, 0.05);
+    --color-black-06: rgba(0, 0, 0, 0.06);
+    --color-black-08: rgba(0, 0, 0, 0.08);
+    --color-black-10: rgba(0, 0, 0, 0.1);
+    --color-black-12: rgba(0, 0, 0, 0.12);
+    --color-white-80: rgba(255, 255, 255, 0.8);
+    --color-gray-100: #eee;
+    --color-primary-10: rgba(9, 116, 242, 0.1);
+    --color-green-accent-10: rgba(86, 244, 146, 0.1);
+    --color-orange-accent-10: rgba(254, 168, 29, 0.1);
+    --color-orange-500: #FE8D01;
+    --color-orange-400: #FF9100;
+    --color-green-500: #00C853;
+    --color-green-400: #10B981;
+    --color-blue-600: #4353FF;
+    --color-blue-500: #3B82F6;
+    --color-gray-800: #1F2937;
+    --color-light-bg-2: #F8F9FA;
+}
+
+/* ========================================
+     Custom Banner Styles
+  ======================================== */
+.customBanner {
+    position: relative;
+}
+
+.customBanner .hero-img figure {
+    position: absolute;
+    bottom: -30px;
+}
+
+/* ========================================
+     Total Visibility Section Styles
+  ======================================== */
+
+.total-visibility-section {
+    padding: 50px 0;
+}
+
+/* Left Content */
+.visibility-left-content {
+    padding-right: 30px;
+}
+
+.visibility-main-title {
+    font-size: 40px;
+    color: var(--color-text-dark);
+    margin-bottom: 80px;
+}
+
+.visibility-left-content .visibility-description {
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--color-text-muted);
+    margin-bottom: 20px;
+}
+
+.visibility-left-content .visibility-description:last-of-type {
+    margin-bottom: 0;
+}
+
+/* Right Content */
+
+.visibility-top-description {
+    font-size: 20px;
+    line-height: 28px;
+    color: var(--color-text-muted);
+    margin-bottom: 30px;
+}
+
+.visibility-image-wrapper {
+    text-align: right;
+}
+
+
+
+/* ========================================
+     Why Business Need Section
+  ======================================== */
+
+.why-business-need-section {
+    padding: 70px 0;
+    background-color: var(--color-gray-50);
+}
+
+/* Header */
+.why-header {
+    margin-bottom: 50px;
+}
+
+.why-subtitle {
+    font-size: 20px;
+    line-height: 30px;
+    color: var(--color-text-muted);
+    max-width: 1100px;
+}
+
+.why-subtitle-italic {
+    font-size: 24px;
+    line-height: 30px;
+    font-style: italic;
+    color: var(--color-text-dark);
+    margin-top: 25px;
+}
+
+/* Feature Rows */
+.why-feature-row:nth-child(even) .row {
+    flex-direction: row-reverse;
+}
+
+.why-feature-row:nth-child(odd) .row .why-content {
+    padding-left: 40px;
+}
+
+.why-feature-row {
+    margin-bottom: 10px;
+}
+
+.why-feature-row:last-child {
+    margin-bottom: 0;
+}
+
+.why-feature-title {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 30px;
+    color: var(--color-text-dark);
+    margin-bottom: 15px;
+}
+
+.why-feature-text {
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+.why-image-wrapper figure {
+    text-align: center;
+}
+
+
+
+
+/* ========================================
+     Company Management Section Styles
+  ======================================== */
+.company-management-section .key-benefits-title {
+    font-weight: 500;
+}
+
+.company-management-section.relationship-building-section>.container:after {
+    display: none;
+}
+
+.company-management-section .benefit-icon.gray-icon {
+    background: linear-gradient(135deg, var(--color-gray-gradient-start) 0%, var(--color-gray-gradient-end) 100%);
+}
+
+.sky-blue-icon {
+    background: var(--color-primary-light-20);
+}
+
+.sky-blue-icon i {
+    color: var(--color-primary);
+}
+
+.company-management-section .benefit-icon {
+    opacity: 0.7;
+}
+
+.company-management-section .benefit-icon.gray-icon i {
+    color: var(--color-gray-600);
+}
+
+.company-management-section .benefit-cta-text {
+    font-size: 18px;
+    line-height: 28px;
+    font-style: italic;
+    color: var(--color-text-dark);
+    margin-bottom: 10px;
+    flex-grow: 1;
+}
+
+.btn-primary {
+    border-radius: 4px;
+    font-weight: 400;
+    font-size: 18px;
+    background-color: var(--color-accent);
+    padding: 9px 22px;
+    color: var(--color-white);
+    transition: all .4s ease-in-out;
+}
+
+.btn-primary i {
+    padding-left: 5px;
+    display: inline-block;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+
+
+/* ========================================
+     Company Management CTA Inefficiency Section
+  ======================================== */
+.company-management-cta-inefficiency {
+    padding-top: 20px !important;
+}
+
+.contact_management_banner {
+    background-repeat: no-repeat;
+    padding-bottom: 20px;
+}
+
+.contact_management_banner_content h1 {
+    max-width: 653px;
+    line-height: auto;
+}
+
+.contact_management_banner_content p {
+    margin-top: 25px;
+    margin-bottom: 40px;
+    line-height: 30px;
+}
+
+.custom_btn_area {
+    padding: 8px 22px;
+
+    span {
+        padding-right: 10px;
+    }
+}
+
+/* ========================================
+   Custom Chaos Section Styles
+======================================== */
+
+.custom_chaos_section {
+    padding: 40px 0;
+    background-color: var(--color-white);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center -700px;
+}
+
+/* Left Content */
+.chaos-left-content {
+    padding-right: 64px;
+}
+
+.chaos-main-title {
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--color-text-dark);
+    margin-bottom: 30px;
+}
+
+
+/* Right Content */
+
+.chaos-text {
+    font-size: 14px;
+    line-height: 24px;
+    color: var(--color-text-muted);
+    margin-bottom: 15px;
+}
+
+.chaos-text:last-of-type {
+    margin-bottom: 0;
+}
+
+.chaos-text-highlight {
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 40px;
+}
+
+
+
+/* ========================================
+   Connected Platform Section Styles
+======================================== */
+
+.connected-platform-section {
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 50px 0;
+    overflow: hidden;
+}
+
+/* Platform Content */
+.platform-main-title {
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 50px;
+    margin-bottom: 10px;
+}
+
+.platform-description {
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--color-text-light-muted);
+    margin-bottom: 20px;
+}
+
+.platform-cta-wrapper {
+    margin-top: 0px;
+}
+
+/* CTA Button */
+.platform-cta-wrapper .cta-btn {
+    padding: 7px 20px;
+}
+
+/* Quote Box */
+.platform-quote-box {
+    background-color: var(--color-white);
+    padding: 24px;
+    border-radius: 10px;
+    position: relative;
+    margin-top: 30px;
+}
+
+.platform-quote-box:after,
+.platform-quote-box:before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+    z-index: -1
+}
+
+.platform-quote-box:after {
+    top: -12px;
+    left: -12px;
+    background-image: url('data:image/svg+xml,<svg width="102" height="96" viewBox="0 0 102 96" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="102" height="96" rx="16" fill="%23FC8802"/></svg>');
+}
+
+.platform-quote-box:before {
+    bottom: -15px;
+    left: 54%;
+    background-image: url('data:image/svg+xml,<svg width="495" height="136" viewBox="0 0 495 136" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="495" height="136" rx="12" fill="%230974F2"/></svg>');
+}
+
+.platform-quote-text {
+    font-size: 32px;
+    line-height: 48px;
+    font-weight: 500;
+    font-style: italic;
+    margin-bottom: 0;
+}
+
+
+
+/* ========================================
+   Powerful Features Section Styles
+======================================== */
+
+.powerful-features-section {
+    padding: 70px 0;
+    position: relative;
+}
+
+.powerful-features-section .row.m-0 [class^='col-lg'] {
+    padding: 0;
+}
+
+/* Left Content */
+.features-main-title {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 35px;
+}
+
+.features-description {
+    font-size: 24px;
+    line-height: 36px;
+    color: var(--color-text-muted);
+    margin-bottom: 0;
+    font-weight: 400;
+    font-style: italic;
+}
+
+/* Feature Cards */
+.features-right-content {
+    padding-left: 60px;
+}
+
+.features-right-content [class^='col-lg']:nth-child(2n) {
+    border-left: 1px solid var(--color-white-light);
+}
+
+.features-right-content [class^='col-lg']:nth-child(2n) .feature-box {
+    padding-left: 30px;
+}
+
+.feature-box {
+    padding: 20px;
+    height: 100%;
+    transition: all 0.3s ease;
+    border-bottom: 1px solid var(--color-white-light);
+}
+
+.feature-box:hover {
+    box-shadow: 0 8px 24px var(--color-black-10);
+    transform: translateY(-4px);
+}
+
+.feature-icon {
+    margin-bottom: 15px;
+}
+
+.feature-icon i {
+    font-size: 26px;
+    color: var(--color-primary);
+}
+
+.feature-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    line-height: 30px;
+}
+
+.feature-text {
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--color-text-muted);
+    margin-bottom: 0;
+}
+
+/* CTA Button Wrapper */
+.feature-cta-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0;
+    height: 100%;
+    min-height: 200px;
+}
+
+.feature-cta-wrapper .cta-btn {
+    padding: 9px 20px;
+    background: var(--color-accent);
+}
+
+.feature-cta-wrapper .cta-btn:hover {
+    background: var(--color-primary);
+}
+
+
+
+/* ========================================
+   Relationship Building Section Styles
+======================================== */
+
+.relationship-building-section {
+    padding: 70px 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.relationship-building-section>.container {
+    position: relative;
+    z-index: 1;
+}
+
+.relationship-building-section>.container:after {
+    content: '';
+    position: absolute;
+    top: 220px;
+    width: 100%;
+    height: 100%;
+    background-image: url('../../assets/images/bg-line.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+/* Header Styling */
+.relationship-main-title {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.relationship-subtitle {
+    font-size: 20px;
+    line-height: 30px;
+    color: var(--color-text-muted);
+    margin-bottom: 0;
+}
+
+.relationship-subtitle+.relationship-subtitle {
+    margin-top: 20px;
+}
+
+
+/* Key Benefits Title */
+.key-benefits-title {
+    font-size: 24px;
+    color: var(--color-text-dark);
+    margin-top: 20px;
+    margin-bottom: 35px;
+}
+
+/* Benefit Cards */
+.benefit-card {
+    background-color: var(--color-white);
+    padding: 20px;
+    height: 100%;
+    box-shadow: 0 4px 20px var(--color-black-06);
+    transition: all 0.3s ease;
+    border: 1px solid var(--color-white-80);
+}
+
+.benefit-card:hover {
+    box-shadow: 0 8px 30px var(--color-black-12);
+    transform: translateY(-6px);
+}
+
+/* Benefit Icons */
+.benefit-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.benefit-icon i {
+    font-size: 30px;
+}
+
+/* Icon Color Variations */
+.green-icon {
+    background: linear-gradient(135deg, var(--color-green-100) 0%, var(--color-green-200) 100%);
+}
+
+.green-icon i {
+    color: var(--color-green-600);
+}
+
+.orange-icon {
+    background: linear-gradient(135deg, var(--color-orange-100) 0%, var(--color-orange-200) 100%);
+}
+
+.orange-icon i {
+    color: var(--color-orange-600);
+}
+
+.blue-icon {
+    background: linear-gradient(135deg, var(--color-blue-100) 0%, var(--color-blue-200) 100%);
+}
+
+.blue-icon i {
+    color: var(--color-primary);
+}
+
+/* Card Content */
+.benefit-card-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--color-text-dark);
+    margin-bottom: 16px;
+}
+
+.benefit-card-text {
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--color-text-dark);
+    margin-bottom: 15px;
+}
+
+
+
+/* ========================================
+   Service Partners Section Styles
+======================================== */
+
+.service-partners-section {
+    padding: 60px 0;
+    background-color: var(--color-white);
+}
+
+/* Left Content */
+.partners-left-content {
+    padding-right: 50px;
+}
+
+.partners-left-content .talk-expert-btn {
+    display: block;
+    min-height: auto;
+    height: auto;
+}
+
+/* .partners-left-content .talk-expert-btn .cta-btn{
+  padding: 7px 20px;
+} */
+
+.partners-main-title {
+    font-size: 40px;
+    color: var(--color-text-dark);
+    margin-bottom: 20px;
+}
+
+.partners-description {
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--color-text-dark);
+    margin-bottom: 15px;
+}
+
+.partners-description:last-of-type {
+    margin-bottom: 25px;
+}
+
+/* Right Content - Image */
+.partners-image-wrapper {
+    position: relative;
+}
+
+
+
+/* ========================================
+   Contact Management Testimonial Section Styles
+======================================== */
+.contact-management-testimonial {
+    padding: 60px 0;
+    background: linear-gradient(0deg, var(--color-light-grey), var(--color-light-grey)), linear-gradient(105.98deg, var(--color-primary-10) 0.42%, var(--color-green-accent-10) 50.21%, var(--color-orange-accent-10) 100%);
+}
+
+.contact-management-testimonial .testimonial-title {
+    margin-bottom: 15px;
+}
+
+.contact-management-testimonial .testimonial-description {
+    font-size: 20px;
+    line-height: 30px;
+    color: var(--color-text-muted);
+    margin-bottom: 10px;
+}
+
+.contact-management-testimonial .testimonial-badge {
+    color: var(--color-text-muted);
+}
+
+/* ========================================
+     Unique Ticket System Section Styles
+  ======================================== */
+
+.unique-ticket-system-section {
+    padding: 55px 0;
+    background-color: var(--color-white);
+}
+
+/* Title Wrapper & Brackets */
+.ticket-system-title-wrapper {
+    position: relative;
+    max-width: 500px;
+    position: relative;
+    z-index: 1;
+    background-color: var(--color-white);
+}
+
+.ticket-system-title-wrapper:before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: -12px;
+    left: -12px;
+    width: 102px;
+    height: 96px;
+    background-image: url('data:image/svg+xml,<svg width="102" height="96" viewBox="0 0 102 96" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="102" height="96" rx="16" fill="%23FC8802"/></svg>');
+}
+
+.ticket-system-title-wrapper:after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    bottom: -12px;
+    right: -12px;
+    width: 277px;
+    height: 184px;
+    background-image: url('data:image/svg+xml,<svg width="277" height="184" viewBox="0 0 277 184" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="277" height="184" rx="12" fill="%230974F2"/></svg>');
+}
+
+.ticket-system-main-title {
+    font-size: 40px;
+    font-weight: 600;
+    padding: 30px;
+    border-radius: 10px;
+    color: var(--color-text-dark);
+    background-color: var(--color-white);
+    margin: 0;
+    position: relative;
+    z-index: 1;
+}
+
+/* Feature List */
+.ticket-system-features {
+    padding-left: 70px;
+}
+
+.ticket-feature-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.ticket-feature-item:last-child {
+    margin-bottom: 0;
+}
+
+.ticket-feature-icon-wrapper {
+    margin-right: 20px;
+    flex-shrink: 0;
+}
+
+.ticket-feature-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    border: 1px solid;
+}
+
+.ticket-feature-icon.icon-blue {
+    border-color: var(--color-primary-light-50);
+    color: var(--color-primary);
+}
+
+.ticket-feature-icon.icon-orange {
+    border-color: var(--color-orange-light-50);
+    color: var(--color-accent);
+}
+
+.ticket-feature-icon.icon-green {
+    border-color: var(--color-green-light-50);
+    color: var(--color-green-700);
+}
+
+.ticket-feature-content {
+    padding-top: 5px;
+}
+
+.ticket-feature-title {
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 600;
+    color: var(--color-text-dark);
+    margin-bottom: 5px;
+}
+
+.ticket-feature-text {
+    font-size: 16px;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+.ticket-system-features article p {
+    font-size: 20px;
+    line-height: 28px;
+    color: var(--color-text-muted);
+}
+
+.ticket-system-features article p:last-child {
+    margin-bottom: 0;
+}
+
+.ticket-system-features article small {
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--color-text-muted);
+}
+
+
+
+/* Total Visibility Section */
+.bgAliceBlue {
+    background-color: var(--color-light-grey);
+}
+
+/* ========================================
+   Smart Matching Section Styles
+======================================== */
+
+.smartMatchingSection {
+    padding: 60px 0;
+    background-color: var(--color-white);
+}
+
+.smartMatchingMainTitle {
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--color-text-dark);
+    margin-bottom: 20px;
+}
+
+.smartMatchingDescription {
+    font-size: 20px;
+    line-height: 30px;
+    color: var(--color-text-muted);
+    margin-bottom: 50px;
+}
+
+.smartMatchingImageWrapper {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px var(--color-black-08);
+}
+
+
+
+/* ========================================
+   Status Updates Section Styles
+======================================== */
+
+.statusUpdatesSection {
+    padding: 80px 0;
+}
+
+.statusUpdatesMainTitle {
+    font-size: 38px;
+    font-weight: 700;
+    color: var(--color-text-dark);
+    margin-bottom: 20px;
+}
+
+.statusUpdatesDescription {
+    font-size: 16px;
+    line-height: 26px;
+    color: var(--color-text-muted);
+    margin-bottom: 60px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 800px;
+}
+
+.statusCard {
+    background: var(--color-white);
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid var(--color-gray-100);
+    box-shadow: 0 5px 20px var(--color-black-05);
+    height: 100%;
+    transition: transform 0.3s ease;
+    text-align: left;
+}
+
+.statusCard:hover {
+    transform: translateY(-5px);
+}
+
+.statusIcon {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.statusIcon.iconBlue {
+    color: var(--color-blue-600);
+}
+
+.statusIcon.iconOrange {
+    color: var(--color-orange-500);
+}
+
+.statusIcon.iconGreen {
+    color: var(--color-green-500);
+}
+
+.statusCardTitle {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--color-text-dark);
+    margin-bottom: 15px;
+}
+
+.statusCardText {
+    font-size: 15px;
+    line-height: 24px;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+
+
+/* ========================================
+   No Guesswork Section Styles
+======================================== */
+.noGuessworkSection.relationship-building-section>.container:after {
+    display: none;
+}
+
+.noGuessworkSection .statusCard {
+    padding: 20px;
+}
+
+.noGuessworkSection .statusIcon {
+    margin-bottom: 0;
+    margin-right: 10px;
+}
+
+.noGuessworkSection .statusCardTitle {
+    margin-bottom: 10px;
+}
+
+/* ========================================
+   Self-Serve Portal Section Styles
+======================================== */
+
+.selfServePortalSection {
+    padding: 60px 0;
+    background-color: var(--color-white);
+}
+
+.dividerLine {
+    position: relative;
+}
+
+.dividerLine::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1px;
+    height: 100%;
+    background-color: var(--color-gray-200);
+}
+
+.selfServeMainTitle {
+    font-size: 38px;
+    font-weight: 700;
+    color: var(--color-text-dark);
+    margin-bottom: 20px;
+}
+
+.selfServeDescription {
+    font-size: 16px;
+    line-height: 26px;
+    color: var(--color-text-muted);
+}
+
+.self-serve-divider {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background-color: var(--color-gray-200);
+    transform: translateX(-50%);
+}
+
+.step-content-wrapper {
+    position: relative;
+    z-index: 1;
+}
+
+.step-image-box {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px var(--color-black-08);
+    background-color: var(--color-light-bg-2);
+    /* Placeholder bg */
+}
+
+.step-badge {
+    display: inline-block;
+    border: 1px solid var(--color-orange-500);
+    color: var(--color-orange-500);
+    font-size: 14px;
+    font-weight: 700;
+    padding: 6px 16px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.step-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--color-text-dark);
+    margin-bottom: 15px;
+}
+
+.step-description {
+    font-size: 16px;
+    line-height: 26px;
+    color: var(--color-text-muted);
+}
+
+
+
+/* ========================================
+     Keep Every Item Accounted For Section
+  ======================================== */
+.keep-accounted-section {
+    padding: 60px 0;
+    background-color: var(--color-gray-50);
+}
+
+.keep-accounted-section .section-title {
+    font-weight: 700;
+    color: var(--color-text-dark);
+    margin-bottom: 25px;
+}
+
+.keep-accounted-section .section-description {
+    font-size: 20px;
+    line-height: 30px;
+    color: var(--color-text-muted);
+}
+
+.accounted-card {
+    background: var(--color-white);
+    padding: 26px 10px;
+    border-radius: 6px;
+    display: flex;
+    align-items: flex-start;
+    /* Align icon to top with text */
+    gap: 10px;
+    height: 100%;
+    /* No shadow by default to match clean look, or very subtle */
+    transition: transform 0.3s ease;
+}
+
+.accounted-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px var(--color-black-05);
+}
+
+.accounted-icon {
+    min-width: 32px;
+    height: 32px;
+    /* Removed background radius and color backgrounds */
+    display: flex;
+    align-items: flex-start;
+    /* Align icon to top with text */
+    justify-content: flex-start;
+    font-size: 32px;
+    /* icon size from image */
+    margin-top: 3px;
+}
+
+.accounted-icon.icon-orange {
+    color: var(--color-orange-400);
+}
+
+.accounted-icon.icon-blue {
+    color: var(--color-blue-500);
+}
+
+.accounted-icon.icon-green {
+    color: var(--color-green-400);
+}
+
+.accounted-icon.icon-dark {
+    color: var(--color-gray-800);
+}
+
+.accounted-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--color-text-dark);
+    margin-bottom: 10px;
+}
+
+.accounted-text {
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+
+
+/* ========================================
+     Instant Visibility Section
+  ======================================== */
+.instant-visibility-section {
+    padding: 60px 0;
+    background-color: var(--color-white);
+}
+
+.visibility-image-wrapper figure {
+    margin: 0;
+}
+
+.visibility-image-wrapper img {
+    border-radius: 12px;
+    /* optional shadow if needed to match clean look, keeping it flat for now as per image */
+}
+
+.visibility-content {
+    padding-left: 40px;
+}
+
+.visibility-title {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--color-text-dark);
+    margin-bottom: 25px;
+}
+
+.visibility-text {
+    font-size: 16px;
+    line-height: 28px;
+    color: var(--color-text-muted);
+    margin-bottom: 30px;
+}
+
+.visibility-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 40px;
+}
+
+.visibility-list li {
+    font-size: 16px;
+    line-height: 28px;
+    color: var(--color-text-muted);
+    margin-bottom: 15px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.visibility-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: var(--color-text-dark);
+    /* or a darker gray */
+    font-weight: bold;
+}
+
+
+
+.talk-expert-btnCustom.talk-expert-btnCustom i {
+    font-size: 18px;
+    border: none;
+    padding: 0;
+    border-radius: 0;
+    width: auto;
+    height: auto;
+    transform: inherit;
+    margin-left: 0;
+}
+
+/* ========================================
+   Unified Responsive Design
+======================================== */
+
+/* Large Tablets (992px to 1199px) */
+@media (max-width: 1199px) {
+
+    /* Custom Banner */
+    .customBanner .hero-img figure {
+        position: static;
+    }
+
+    /* Total Visibility */
+    .visibility-left-content {
+        padding-right: 0;
+    }
+
+    .visibility-left-content .visibility-description {
+        font-size: 15px;
+        line-height: 23px;
+    }
+
+    .visibility-top-description {
+        font-size: 17px;
+        line-height: 26px;
+    }
+
+    /* Why Business Need */
+    .why-feature-row:nth-child(odd) .row .why-content {
+        padding-left: 0;
+    }
+
+    /* Custom Chaos */
+    .chaos-left-content {
+        padding-right: 40px;
+    }
+
+    /* Connected Platform */
+    .platform-quote-box:before {
+        bottom: -110px;
+        left: 45%;
+    }
+
+    /* Powerful Features */
+    .features-description {
+        font-size: 17px;
+    }
+
+    .features-right-content {
+        padding-left: 0px;
+    }
+
+    .feature-title {
+        font-size: 19px;
+    }
+
+    /* Relationship Building */
+    .relationship-subtitle,
+    .relationship-description {
+        font-size: 17px;
+    }
+
+    .benefit-card-text {
+        font-size: 15px;
+        margin-bottom: 0;
+    }
+
+    /* Service Partners */
+    .partners-left-content {
+        padding-right: 40px;
+    }
+
+    /* Unique Ticket System */
+    .ticket-system-features {
+        padding-left: 30px;
+    }
+
+    /* Self Serve Portal */
+    .dividerLine::before {
+        display: none;
+    }
+}
+
+/* Tablets (768px to 991px) */
+@media (max-width: 991px) {
+
+    /* Total Visibility */
+    .visibility-left-content {
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .visibility-main-title {
+        font-size: 38px;
+        margin-bottom: 30px;
+    }
+
+    .visibility-left-content .visibility-description {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .visibility-top-description {
+        font-size: 17px;
+        line-height: 26px;
+        text-align: center;
+    }
+
+    .visibility-image-wrapper {
+        text-align: center;
+    }
+
+    /* Why Business Need */
+    .why-business-need-section {
+        padding: 60px 0;
+    }
+
+    .why-header .why-title br {
+        display: none;
+    }
+
+    .why-subtitle {
+        font-size: 17px;
+        line-height: 26px;
+    }
+
+    .why-subtitle-italic {
+        font-size: 18px;
+    }
+
+    .why-feature-row {
+        margin-bottom: 50px;
+    }
+
+    .why-content {
+        text-align: center;
+        margin: 20px 0;
+    }
+
+    .why-feature-row:nth-child(odd) .row .why-content {
+        padding-left: 0;
+    }
+
+    /* Company Management */
+    .company-management-section .benefit-cta-card {
+        text-align: left;
+        align-items: flex-start;
+    }
+
+    .company-management-section .benefit-cta-text {
+        font-size: 17px;
+        line-height: 26px;
+    }
+
+    /* Custom Chaos */
+    .custom_chaos_section {
+        background-position: center;
+    }
+
+    .chaos-main-title {
+        font-size: 34px;
+        margin-bottom: 40px;
+    }
+
+    .chaos-left-content {
+        padding-right: 20px;
+    }
+
+    .chaos-text {
+        font-size: 16px;
+    }
+
+    /* Connected Platform */
+    .platform-cta-btn {
+        padding: 16px 36px;
+        font-size: 15px;
+    }
+
+    .platform-quote-text {
+        font-size: 28px;
+    }
+
+    .platform-quote-box:before {
+        bottom: -68px;
+        left: 33%;
+    }
+
+    /* Powerful Features */
+    .features-main-title {
+        font-size: 38px;
+    }
+
+    .features-description {
+        font-size: 16px;
+    }
+
+    .features-left-content {
+        padding-right: 0;
+        text-align: center;
+        max-width: 700px;
+        margin: 0 auto;
+    }
+
+    .feature-cta-wrapper {
+        min-height: 150px;
+    }
+
+    /* Relationship Building */
+    .relationship-subtitle,
+    .relationship-description {
+        font-size: 16px;
+    }
+
+    .key-benefits-title {
+        font-size: 28px;
+    }
+
+    /* Service Partners */
+    .partners-description {
+        margin-bottom: 20px;
+    }
+
+    .partners-description:last-of-type {
+        margin-bottom: 30px;
+    }
+
+    .partners-left-content {
+        padding-right: 0;
+    }
+
+    .partners-cta-btn {
+        padding: 16px 36px;
+        font-size: 15px;
+    }
+
+    /* Unique Ticket System */
+    .ticket-system-title-wrapper {
+        margin: 0 auto 50px;
+        text-align: center;
+    }
+
+    .ticket-system-main-title {
+        font-size: 32px;
+    }
+
+    .ticket-system-features {
+        padding-left: 0;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    /* Self Serve Portal */
+    .selfServePortalSection {
+        padding: 50px 0;
+    }
+
+    .selfServeMainTitle {
+        font-size: 28px;
+    }
+
+    .col-lg-6.mb-5.mb-lg-0 {
+        margin-bottom: 50px !important;
+    }
+
+    /* Instant Visibility */
+    .visibility-content {
+        padding-left: 0;
+        margin-top: 40px;
+    }
+
+    .visibility-title {
+        font-size: 32px;
+    }
+}
+
+/* Mobile Landscape and Portrait (768px and below) */
+@media (max-width: 767px) {
+
+    /* Total Visibility */
+    .total-visibility-section {
+        padding: 40px 0;
+    }
+
+    .visibility-main-title {
+        font-size: 32px;
+        margin-bottom: 25px;
+        line-height: 1.25;
+    }
+
+    .visibility-left-content .visibility-description {
+        font-size: 15px;
+        line-height: 24px;
+        margin-bottom: 16px;
+    }
+
+    .visibility-top-description {
+        font-size: 16px;
+        line-height: 25px;
+        margin-bottom: 25px;
+    }
+
+    /* Why Business Need */
+    .why-business-need-section {
+        padding: 40px 0;
+    }
+
+    .why-header {
+        margin-bottom: 40px;
+    }
+
+    .why-title {
+        font-size: 28px;
+        margin-bottom: 18px;
+    }
+
+    .why-subtitle {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .why-subtitle-italic {
+        font-size: 17px;
+        margin-top: 20px;
+    }
+
+    .why-feature-row {
+        margin-bottom: 40px;
+    }
+
+    .why-feature-title {
+        font-size: 22px;
+        margin-bottom: 12px;
+    }
+
+    .why-feature-text {
+        font-size: 15px;
+        line-height: 24px;
+    }
+
+    /* Company Management */
+    .company-management-section .benefit-cta-text {
+        font-size: 16px;
+        line-height: 25px;
+        margin-bottom: 25px;
+    }
+
+    .company-management-section .benefit-cta-btn {
+        font-size: 15px;
+        padding: 11px 24px;
+    }
+
+    /* Custom Chaos */
+    .custom_chaos_section {
+        padding: 60px 0;
+    }
+
+    .chaos-left-content {
+        padding-right: 0;
+    }
+
+    .chaos-main-title {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .chaos-businessman-image {
+        text-align: center;
+    }
+
+    .chaos-right-content {
+        padding-left: 0;
+        margin-top: 0;
+    }
+
+    .chaos-text {
+        font-size: 16px;
+        line-height: 1.7;
+        text-align: left;
+        margin-bottom: 20px;
+    }
+
+    .chaos-text-highlight {
+        font-size: 20px;
+    }
+
+    /* Connected Platform */
+    .platform-main-title {
+        font-size: 34px;
+        line-height: 1.3;
+        margin-bottom: 22px;
+    }
+
+    .platform-description {
+        font-size: 15px;
+        line-height: 1.65;
+        margin-bottom: 30px;
+    }
+
+    .platform-cta-btn {
+        padding: 15px 32px;
+        font-size: 14px;
+        gap: 10px;
+    }
+
+    .platform-quote-box {
+        padding: 35px 30px;
+        border-radius: 16px;
+    }
+
+    .platform-quote-text {
+        font-size: 20px;
+        line-height: 1.6;
+    }
+
+    .platform-quote-box:after,
+    .platform-quote-box:before {
+        display: none;
+    }
+
+    /* Powerful Features */
+    .powerful-features-section {
+        padding: 50px 0;
+    }
+
+    .features-main-title {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .features-description {
+        font-size: 15px;
+        line-height: 1.65;
+    }
+
+    .features-left-content {
+        margin-bottom: 0;
+    }
+
+    .feature-box {
+        padding: 28px 24px;
+    }
+
+    .feature-icon {
+        margin-bottom: 10px;
+    }
+
+    .feature-icon i {
+        font-size: 24px;
+    }
+
+    .feature-title {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .feature-text {
+        font-size: 14px;
+    }
+
+    .feature-cta-wrapper {
+        min-height: 120px;
+        border: none;
+    }
+
+    .features-right-content [class^='col-lg']:nth-child(2n) {
+        border-left: none;
+    }
+
+    .features-right-content [class^='col-lg']:nth-child(2n) .feature-box {
+        padding-left: 20px;
+    }
+
+    /* Relationship Building */
+    .relationship-building-section {
+        padding: 60px 0;
+    }
+
+    .relationship-main-title {
+        font-size: 34px;
+        margin-bottom: 20px;
+    }
+
+    .relationship-subtitle {
+        font-size: 15px;
+        margin-bottom: 18px;
+        line-height: 22px;
+    }
+
+    .relationship-description {
+        font-size: 15px;
+    }
+
+    .key-benefits-title {
+        font-size: 26px;
+        margin-top: 10px;
+    }
+
+    .benefit-card-title {
+        font-size: 19px;
+        margin-bottom: 14px;
+    }
+
+    .benefit-card-text {
+        font-size: 15px;
+        line-height: 1.65;
+    }
+
+    /* Service Partners */
+    .partners-left-content {
+        text-align: center;
+    }
+
+    .partners-main-title {
+        font-size: 34px;
+        margin-bottom: 24px;
+    }
+
+    .partners-description {
+        font-size: 15px;
+        line-height: 1.65;
+    }
+
+    .partners-description:last-of-type {
+        margin-bottom: 28px;
+    }
+
+    .partners-image-wrapper {
+        padding: 10px;
+        text-align: center;
+    }
+
+    /* Smart Matching */
+    .smartMatchingSection {
+        padding: 50px 0;
+    }
+
+    .smartMatchingMainTitle {
+        font-size: 28px;
+    }
+
+    .smartMatchingDescription {
+        font-size: 15px;
+        margin-bottom: 30px;
+    }
+
+    /* Status Updates */
+    .statusUpdatesSection {
+        padding: 50px 0;
+    }
+
+    .statusUpdatesMainTitle {
+        font-size: 28px;
+    }
+
+    .statusUpdatesDescription {
+        font-size: 15px;
+        margin-bottom: 40px;
+    }
+
+    .statusCard {
+        padding: 25px;
+    }
+
+    /* Keep Every Item Accounted */
+    .keep-accounted-section {
+        padding: 40px 0;
+    }
+
+    .keep-accounted-section .section-title {
+        font-size: 28px;
+    }
+
+    .accounted-card {
+        padding: 20px;
+        flex-direction: column;
+    }
+
+    .accounted-icon {
+        margin-bottom: 15px;
+    }
+
+    /* Instant Visibility */
+    .instant-visibility-section {
+        padding: 40px 0;
+    }
+
+    .visibility-title {
+        font-size: 28px;
+    }
+}
+
+/* Small Mobile (576px and below) */
+@media (max-width: 575px) {
+
+    /* Total Visibility */
+    .visibility-main-title {
+        font-size: 28px;
+        margin-bottom: 20px;
+        line-height: 1.3;
+    }
+
+    .visibility-left-content .visibility-description {
+        font-size: 14px;
+        line-height: 22px;
+        margin-bottom: 14px;
+    }
+
+    .visibility-top-description {
+        font-size: 15px;
+        line-height: 23px;
+        margin-bottom: 20px;
+    }
+
+    /* Why Business Need */
+    .why-title {
+        font-size: 24px;
+    }
+
+    .why-subtitle {
+        font-size: 15px;
+        line-height: 23px;
+    }
+
+    .why-subtitle-italic {
+        font-size: 16px;
+    }
+
+    .why-feature-title {
+        font-size: 20px;
+    }
+
+    .why-feature-text {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    /* Company Management */
+    .company-management-section .benefit-cta-card {
+        text-align: center;
+        align-items: center;
+    }
+
+    /* Custom Chaos */
+    .custom_chaos_section {
+        padding: 50px 0;
+    }
+
+    .chaos-main-title {
+        font-size: 28px;
+        line-height: 1.3;
+        margin-bottom: 30px;
+    }
+
+    /* Connected Platform */
+    .connected-platform-section {
+        padding: 40px 0;
+    }
+
+    .platform-main-title {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .platform-description {
+        font-size: 14px;
+        margin-bottom: 28px;
+    }
+
+    .platform-cta-btn {
+        padding: 14px 28px;
+        font-size: 14px;
+        width: 100%;
+        justify-content: center;
+        max-width: 340px;
+    }
+
+    .platform-quote-box {
+        padding: 20px;
+        border-radius: 14px;
+        text-align: center;
+    }
+
+    .platform-quote-text {
+        font-size: 16px;
+        line-height: 1.65;
+    }
+
+    /* Powerful Features */
+    .powerful-features-section {
+        padding: 50px 0;
+    }
+
+    .features-main-title {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .features-description {
+        font-size: 14px;
+    }
+
+    .feature-box {
+        padding: 25px 20px;
+    }
+
+    .feature-icon i {
+        font-size: 22px;
+    }
+
+    .feature-title {
+        font-size: 17px;
+    }
+
+    .feature-text {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .feature-demo-btn {
+        width: 100%;
+        justify-content: center;
+        max-width: 320px;
+        padding: 15px 28px;
+        font-size: 14px;
+    }
+
+    .feature-cta-wrapper {
+        min-height: 100px;
+    }
+
+    /* Relationship Building */
+    .relationship-building-section {
+        padding: 50px 0;
+    }
+
+    .relationship-main-title {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .relationship-subtitle,
+    .relationship-description {
+        font-size: 14px;
+    }
+
+    .key-benefits-title {
+        font-size: 24px;
+    }
+
+    .benefit-card-text {
+        font-size: 14px;
+    }
+
+    /* Service Partners */
+    .service-partners-section {
+        padding: 50px 0;
+    }
+
+    .partners-main-title {
+        font-size: 28px;
+        line-height: 1.3;
+        margin-bottom: 20px;
+    }
+
+    .partners-description {
+        font-size: 14px;
+        margin-bottom: 18px;
+    }
+
+    .partners-description:last-of-type {
+        margin-bottom: 25px;
+    }
+
+    .partners-image-wrapper {
+        padding: 5px;
+    }
+
+    /* Unique Ticket System */
+    .unique-ticket-system-section {
+        padding: 50px 0;
+    }
+
+    .unique-ticket-system-section .ticket-system-title-wrapper {
+        padding: 20px;
+    }
+
+    .unique-ticket-system-section .ticket-system-main-title {
+        font-size: 26px;
+    }
+
+    .unique-ticket-system-section .ticket-feature-item {
+        margin-bottom: 30px;
+    }
+
+    .unique-ticket-system-section .ticket-feature-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+
+    .unique-ticket-system-section .ticket-feature-title {
+        font-size: 17px;
+    }
+
+    .unique-ticket-system-section .ticket-feature-text {
+        font-size: 14px;
+    }
+
+    .unique-ticket-system-section .ticket-system-title-wrapper:before {
+        top: 6px;
+        left: 6px;
+    }
+
+    .unique-ticket-system-section .ticket-system-title-wrapper:after {
+        bottom: 8px;
+        right: 8px;
+        width: 200px;
+        height: 130px;
+    }
+
+    .unique-ticket-system-section .ticket-system-main-title {
+        padding: 20px;
+    }
+}
+
+/* Extra Small Mobile (480px and below) */
+@media (max-width: 480px) {
+
+    /* Total Visibility */
+    .visibility-main-title {
+        font-size: 24px;
+        margin-bottom: 18px;
+    }
+
+    .visibility-left-content .visibility-description {
+        font-size: 14px;
+        line-height: 21px;
+    }
+
+    .visibility-top-description {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    /* Custom Chaos */
+    .chaos-main-title {
+        font-size: 24px;
+    }
+
+    /* Connected Platform */
+    .platform-main-title {
+        font-size: 24px;
+    }
+
+    .platform-description {
+        font-size: 14px;
+    }
+
+    .platform-quote-text {
+        font-size: 14px;
+    }
+
+    .platform-cta-wrapper .cta-btn {
+        padding: 7px 14px;
+        font-size: 14px;
+    }
+
+    /* Powerful Features */
+    .features-main-title {
+        font-size: 21px;
+    }
+
+    .features-description {
+        font-size: 14px;
+    }
+
+    .feature-box {
+        padding: 22px 18px;
+        border-radius: 12px;
+    }
+
+    .feature-title {
+        font-size: 16px;
+    }
+
+    .feature-text {
+        font-size: 13px;
+    }
+
+    .feature-demo-btn {
+        font-size: 14px;
+        padding: 14px 24px;
+    }
+
+    /* Relationship Building */
+    .relationship-main-title {
+        font-size: 26px;
+    }
+
+    .relationship-subtitle,
+    .relationship-description {
+        font-size: 14px;
+    }
+
+    .key-benefits-title {
+        font-size: 22px;
+    }
+
+    .benefit-card {
+        padding: 25px 20px;
+        border-radius: 14px;
+    }
+
+    .benefit-card-title {
+        font-size: 17px;
+    }
+
+    .benefit-card-text {
+        line-height: 1.6;
+    }
+
+    /* Service Partners */
+    .partners-main-title {
+        font-size: 26px;
+    }
+
+    .partners-description {
+        font-size: 14px;
+    }
+}

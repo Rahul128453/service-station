@@ -1,0 +1,424 @@
+
+  /* ========================================
+     Total Visibility Section Styles
+  ======================================== */
+  
+  .total-visibility-section {
+    padding: 50px 0;
+  }
+  
+  /* Left Content */
+  .visibility-left-content {
+    padding-right: 30px;
+  }
+  
+  .visibility-main-title {
+    font-size: 40px;
+    color: var(--color-text-dark);
+    margin-bottom: 80px;
+  }
+  
+  .visibility-left-content .visibility-description {
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--color-text-muted);
+    margin-bottom: 20px;
+  }
+  
+  .visibility-left-content .visibility-description:last-of-type {
+    margin-bottom: 0;
+  }
+  
+  /* Right Content */
+  
+  .visibility-top-description {
+    font-size: 20px;
+    line-height: 28px;
+    color: var(--color-text-muted);
+    margin-bottom: 30px;
+  }
+  
+  .visibility-image-wrapper {
+    text-align: right;
+  }
+  
+  /* ========================================
+     Total Visibility - Responsive Design
+  ======================================== */
+
+  /* Large Tablets (992px to 1199px) */
+  @media (max-width: 1199px) {
+    .visibility-left-content {
+      padding-right:0;
+    }
+    
+    .visibility-left-content .visibility-description {
+      font-size: 15px;
+      line-height: 23px;
+    }
+    
+    .visibility-top-description {
+      font-size: 17px;
+      line-height: 26px;
+    }
+  }
+  
+  /* Tablets (768px to 991px) */
+  @media (max-width: 991px) {    
+    .visibility-left-content {
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .visibility-main-title {
+      font-size: 38px;
+      margin-bottom: 30px;
+    }
+    
+    .visibility-left-content .visibility-description {
+      font-size: 16px;
+      line-height: 24px;
+    }
+    
+    .visibility-top-description {
+      font-size: 17px;
+      line-height: 26px;
+      text-align: center;
+    }
+    .visibility-image-wrapper{
+        text-align: center;
+    }
+  }
+  
+  /* Mobile Landscape and Portrait (768px and below) */
+  @media (max-width: 767px) {
+    .total-visibility-section {
+      padding: 40px 0;
+    }
+    
+    .visibility-main-title {
+      font-size: 32px;
+      margin-bottom: 25px;
+      line-height: 1.25;
+    }
+    
+    .visibility-left-content .visibility-description {
+      font-size: 15px;
+      line-height: 24px;
+      margin-bottom: 16px;
+    }
+    
+    .visibility-top-description {
+      font-size: 16px;
+      line-height: 25px;
+      margin-bottom: 25px;
+    }
+  }
+  
+  /* Small Mobile (576px and below) */
+  @media (max-width: 575px) {
+    
+    .visibility-main-title {
+      font-size: 28px;
+      margin-bottom: 20px;
+      line-height: 1.3;
+    }
+    
+    .visibility-left-content .visibility-description {
+      font-size: 14px;
+      line-height: 22px;
+      margin-bottom: 14px;
+    }
+    
+    .visibility-top-description {
+      font-size: 15px;
+      line-height: 23px;
+      margin-bottom: 20px;
+    }
+  }
+  
+  /* Extra Small Mobile (480px and below) */
+  @media (max-width: 480px) {
+    .visibility-main-title {
+      font-size: 24px;
+      margin-bottom: 18px;
+    }
+    
+    .visibility-left-content .visibility-description {
+      font-size: 14px;
+      line-height: 21px;
+    }
+    
+    .visibility-top-description {
+      font-size: 14px;
+      line-height: 22px;
+    }
+  }
+
+  /* ========================================
+     Why Business Need Section
+  ======================================== */
+  
+  .why-business-need-section {
+    padding: 70px 0;
+    background-color: #F8FAFB;
+  }
+  
+  /* Header */
+  .why-header {
+    margin-bottom: 50px;
+  }
+    
+  .why-subtitle {
+    font-size: 20px;
+    line-height: 30px;
+    color: var(--color-text-muted);
+    max-width: 1100px;
+  }
+  
+  .why-subtitle-italic {
+    font-size: 24px;
+    line-height: 30px;
+    font-style: italic;
+    color: var(--color-text-dark);
+    margin-top: 25px;
+  }
+  
+  /* Feature Rows */
+  .why-feature-row:nth-child(even) .row{
+    flex-direction: row-reverse;
+  }
+  .why-feature-row:nth-child(odd) .row .why-content{
+    padding-left: 40px;
+  }
+  .why-feature-row {
+    margin-bottom: 10px;
+  }
+  
+  .why-feature-row:last-child {
+    margin-bottom: 0;
+  }
+  
+  .why-feature-title {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 30px;
+    color: var(--color-text-dark);
+    margin-bottom: 15px;
+  }
+  
+  .why-feature-text {
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--color-text-muted);
+    margin: 0;
+  }
+  
+  .why-image-wrapper figure {
+    text-align: center;
+  }
+  
+  
+  /* ========================================
+     Why Business Need - Responsive
+  ======================================== */
+  /* Large Tablets (992px to 1199px) */
+  @media (max-width: 1199px) {
+    .why-feature-row:nth-child(odd) .row .why-content{
+      padding-left: 0;
+    }
+  }
+  /* Tablets (768px to 991px) */
+  @media (max-width: 991px) {
+    .why-business-need-section {
+      padding: 60px 0;
+    }
+    .why-header .why-title br{
+        display: none;
+    }    
+    .why-subtitle {
+      font-size: 17px;
+      line-height: 26px;
+    }
+    
+    .why-subtitle-italic {
+      font-size: 18px;
+    }
+    
+    .why-feature-row {
+      margin-bottom: 50px;
+    }
+    
+    .why-content {
+      text-align: center;
+      margin: 20px 0;
+    }
+    .why-feature-row:nth-child(odd) .row .why-content{
+      padding-left: 0;
+    }
+  }
+  
+  @media (max-width: 767px) {
+    .why-business-need-section {
+      padding: 40px 0;
+    }
+    
+    .why-header {
+      margin-bottom: 40px;
+    }
+    
+    .why-title {
+      font-size: 28px;
+      margin-bottom: 18px;
+    }
+    
+    .why-subtitle {
+      font-size: 16px;
+      line-height: 24px;
+    }
+    
+    .why-subtitle-italic {
+      font-size: 17px;
+      margin-top: 20px;
+    }
+    
+    .why-feature-row {
+      margin-bottom: 40px;
+    }
+    
+    .why-feature-title {
+      font-size: 22px;
+      margin-bottom: 12px;
+    }
+    
+    .why-feature-text {
+      font-size: 15px;
+      line-height: 24px;
+    }
+  }
+  
+  @media (max-width: 575px) {
+    .why-title {
+      font-size: 24px;
+    }
+    
+    .why-subtitle {
+      font-size: 15px;
+      line-height: 23px;
+    }
+    
+    .why-subtitle-italic {
+      font-size: 16px;
+    }
+    
+    .why-feature-title {
+      font-size: 20px;
+    }
+    
+      .why-feature-text {
+        font-size: 14px;
+        line-height: 22px;
+      }
+    }
+
+  /* ========================================
+     Company Management Section Styles
+  ======================================== */
+  .company-management-section .key-benefits-title{
+     font-weight: 500;
+   }
+
+   .company-management-section.relationship-building-section > .container:after {
+        display: none;
+    }
+
+    .company-management-section .benefit-icon.gray-icon {
+        background: linear-gradient(135deg, #E5E7EB 0%, #D1D5DB 100%);
+    }
+
+    .sky-blue-icon{
+        background: rgba(19, 160, 219, 0.2);
+    }
+    
+    .sky-blue-icon i{
+        color: rgba(19, 160, 219, 1);
+    }
+
+    .company-management-section .benefit-icon{
+       opacity: 0.7;
+    }
+
+  .company-management-section .benefit-icon.gray-icon i {
+    color: #4B5563;
+  }
+
+  .company-management-section .benefit-cta-text {
+    font-size: 18px;
+    line-height: 28px;
+    font-style: italic;
+    color: var(--color-text-dark);
+    margin-bottom: 10px;
+    flex-grow: 1;
+  }
+  
+  .btn-primary{
+    border-radius: 4px;
+    font-weight: 400;
+    font-size: 18px;
+    background-color: var(--color-accent);
+    padding: 9px 22px;
+    color: var(--color-white);
+  }
+  .btn-primary i{
+    font-size: 12px;
+    border: 1px solid var(--color-white);
+    padding: 4px;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    transform: rotate(-45deg);
+    margin-left: 5px;
+  }
+  .btn-primary:hover{
+    background-color: var(--color-primary);
+    color: var(--color-white);
+  }
+
+  /* Responsive Styles */
+  @media (max-width: 991px) {
+    .company-management-section .benefit-cta-card {
+      text-align: left;
+      align-items: flex-start;
+    }
+
+    .company-management-section .benefit-cta-text {
+      font-size: 17px;
+      line-height: 26px;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .company-management-section .benefit-cta-text {
+      font-size: 16px;
+      line-height: 25px;
+      margin-bottom: 25px;
+    }
+
+    .company-management-section .benefit-cta-btn {
+      font-size: 15px;
+      padding: 11px 24px;
+    }
+  }
+
+  @media (max-width: 575px) {
+    .company-management-section .benefit-cta-card {
+      text-align: center;
+      align-items: center;
+    }
+  }
+  /* ========================================
+     Company Management CTA Inefficiency Section
+  ======================================== */
+  .company-management-cta-inefficiency {
+    padding-top: 20px !important;
+  }
